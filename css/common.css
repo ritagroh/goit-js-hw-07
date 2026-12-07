@@ -12,3 +12,164 @@ body {
   color: #212121;
   line-height: 1.5;
 }
+
+/* Task 1 */
+
+#categories {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  margin: 24px;
+  padding: 0;
+  list-style: none;
+}
+
+#categories > .item {
+  display: flex;
+  flex-direction: column;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-bottom: 16px;
+  border-radius: 4px;
+  width: 100%;
+  color: #2e2f42;
+  background-color: #f7f6ff;
+}
+
+.item ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+
+.item ul li {
+  padding: 8px 12px;
+  border: 1px solid #808080;
+  border-radius: 4px;
+  width: 100%;
+  font-weight: 400;
+   font-size: 16px;
+}
+
+h2 {
+  line-height: 1.33;
+  font-weight: 600;
+  margin-block-start: 16px;
+  margin-block-end: 16px;
+}
+
+/* Task 2 */
+
+.gallery {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  list-style: none;
+}
+
+.gallery img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.gallery li {
+  width: calc((100% - 48px) / 3);
+}
+
+/* Task 3 */
+#name-input {
+  padding: 8px 16px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0.04em;
+  border: 1px solid #808080;
+  border-radius: 4px;
+  width: 100%;
+}
+h1 {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.33;
+  letter-spacing: 0.04em;
+  color: #2e2f42;
+}
+#name-output {
+  margin-top: 16px;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.33;
+  letter-spacing: 0.04em;
+}
+
+/* Task 4 */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.login-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0.04em;
+  color: #2e2f42;
+}
+
+label > input {
+  border: 1px solid #808080;
+  border-radius: 4px;
+  height: 40px;
+}
+
+label > input:hover {
+  border: 1px solid #000000;
+}
+
+button {
+  padding: 8px 16px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0.04em;
+  color: #fff;
+  background-color: #4e75ff;
+  border: none;
+  border-radius: 8px;
+  width: 86px;
+  height: 40px;
+}
+
+button:hover {
+  background-color: #6c8cff;
+  cursor: pointer;
+}
+
+/* Task 5 */
+.widget {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.widget p {
+  margin: 100px 0 0 0;
+  
+}
+
+.change-color {
+  width: auto;
+  font-weight: 500;
+}
