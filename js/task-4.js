@@ -1,10 +1,12 @@
 'use strict';
 
+const form = document.querySelector('.login-form');
+
 const handleSubmit = event => {
   event.preventDefault();
 
-  const email = form.elements.email.value.trim();
-  const password = form.elements.password.value.trim();
+  const email = event.currentTarget.elements.email.value.trim();
+  const password = event.currentTarget.elements.password.value.trim();
 
   if (email === '' || password === '') {
     alert('All form fields must be filled in');
@@ -17,7 +19,7 @@ const handleSubmit = event => {
   };
 
   console.log(formData);
-  form.reset();
+  event.currentTarget.reset();
 };
 
 form.addEventListener('submit', handleSubmit);
